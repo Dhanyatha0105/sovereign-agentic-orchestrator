@@ -15,6 +15,13 @@ export default function Header({ title, subtitle, onMenuToggle }) {
       </div>
 
       <div className="header-right">
+        {/* Demo badge */}
+        <div className="glass-btn" style={{ padding: '5px 12px', fontSize: 11, gap: 5 }} title="This dashboard runs on bundled sample data">
+          <span style={{ color: 'var(--color-warning, #f5a623)', fontWeight: 600, letterSpacing: '0.04em' }}>
+            DEMO · sample data
+          </span>
+        </div>
+
         {/* Sovereign badge */}
         <div className="glass-btn" style={{ padding: '5px 12px', fontSize: 11, gap: 5 }}>
           <Shield size={11} style={{ color: 'var(--sovereign-secondary)' }} />
@@ -51,7 +58,7 @@ export default function Header({ title, subtitle, onMenuToggle }) {
           boxShadow: '0 1px 4px rgba(88,86,214,0.3)',
           flexShrink: 0,
         }}>
-          SV
+          SO
         </div>
       </div>
     </header>

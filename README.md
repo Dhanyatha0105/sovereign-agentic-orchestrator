@@ -1,5 +1,7 @@
 # SAO — Sovereign Agentic Orchestrator
 
+**Live demo:** https://sovereign-agentic-orchestrator-phi.vercel.app — _Demo: dashboard runs on bundled sample data._
+
 > Enterprise-grade AI Agent Management Platform with Trusted Control Plane, Behavioral Security, and Sovereign Infrastructure Governance.
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-black?style=flat-square&logo=next.js)
